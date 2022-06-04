@@ -2,3 +2,4 @@ This page is an initial space for immortalizing brain storm ideas 🧠⚡. This 
 
 ## Basic idea
 This game will be a turn based rpg with companions with mechanics such as taming, training, use of equipment and evolving. 
+
