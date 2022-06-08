@@ -11,4 +11,5 @@ We will divide each board in 4 columns:
 ## Kanbans
 Our kanbans [here](https://github.com/valydumitru01/GameProjectTest/projects).
 ### A complete list
-- [Initial](https://github.com/valydumitru01/GameProjectTest/projects/1): An initial kanban about the game engine and structure.
+- [Game engine](https://github.com/valydumitru01/GameProjectTest/projects/1): An initial kanban about the game engine and structure.
+- [Documentation](https://github.com/valydumitru01/GameProjectTest/projects/2): A kanban about documentation such as wikis and README.
