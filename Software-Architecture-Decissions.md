@@ -1,0 +1,2 @@
+## Introduction
+In this wiki we're gonna talk about the architectural decisions we are taking during the development of the game. This will include: Software patterns, software tools for documenting or analyzing, DevOps decisions and others alike. 
